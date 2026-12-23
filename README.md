@@ -52,4 +52,4 @@ Sample photo [`examples/eyes.jpg`](examples/eyes.jpg): "Beautiful eyes" by Bess-
 
 ## License
 
-MIT © 2026 Yeshwanth Suresh ([HseyAI](https://github.com/HseyAI))
+© 2026 Yeshwanth Suresh ([HseyAI](https://github.com/HseyAI))
